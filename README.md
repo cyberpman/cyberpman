@@ -1,18 +1,55 @@
-👋 Hi, I’m Ayomiposi Okimi@cyberpman, A passionate Nigerian Ethical Hacker.
+# 👋 Hi, I'm Ayomiposi Okimi
 
-👀 I specialize in penetration testing, vulnerability assessment, and Threat Intelligence Analysis.
+### Aspiring SOC Analyst | Threat Detection | Incident Response
 
-🌱 Currently diving deep into advanced Ethical Hacking techniques and cybersecurity frameworks.
+I'm an aspiring Cybersecurity Analyst passionate about identifying threats, investigating security incidents, and understanding how attackers exploit vulnerabilities. My main focus is Security Operations Centre (SOC) work, supported by a background in ethical hacking.
 
-💞️ Open to collaborating on security audits, bug bounty projects, and Threat Intelligence Analysis.
+### 🛡️ About Me
 
-📫 Reach me at: ayomiposiokimi2@gmail.com
+- 🎓 Completed Certified Ethical Hacker (CEH) training through EC-Council University (ECCU).
+- 🧪 Building practical skills through hands-on labs, security simulations, and technical research.
+- 💼 Open to SOC Analyst, Cybersecurity Analyst, and related opportunities.
+- 🤝 Open to collaborating on security projects and SOC investigations.
 
-😄 Pronouns: Haryormiporsy
+### ⚙️ Areas of Focus
 
-⚡ Fun fact: I once found a critical zero-day vulnerability while exploring a CTF challenge!
+| Domain | Areas of Interest |
+|---|---|
+| SOC Operations | Alert Monitoring, Log Analysis, Incident Triage |
+| Threat Intelligence | IOC Analysis, Threat Research, MITRE ATT&CK |
+| Incident Response | Investigation, Containment, Documentation |
+| Vulnerability Management | Vulnerability Assessment, Security Testing |
+| Network Security | Traffic Analysis, Network Monitoring |
+| Endpoint Security | Endpoint Monitoring, Threat Detection |
 
-<!---
-cyberpman/cyberpman is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🧰 Tools & Technologies
+
+- **Analysis and investigation:** Wireshark, Windows Event Logs, Procmon
+- **Testing and assessment:** Nessus, Burp Suite, Nmap
+- **Concepts and frameworks:** SIEM, EDR, MITRE ATT&CK, Incident Response
+
+### 🏅 LetsDefend Badges
+
+- Malware Analyzer
+- Dynamic Analyst
+- MSHTML
+- Office Document Analyzer
+- Security Solutions
+- Network Analyzer
+- Incident Management
+
+### 🎯 Current Goals
+
+- Strengthen my SOC investigation and incident response skills.
+- Develop deeper expertise in SIEM, EDR, and threat detection.
+- Build and document hands-on cybersecurity projects.
+
+### 🤝 Let's Connect
+
+- 📧 **Email:** ayomiposiokimi2@gmail.com
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ayomiposi-okimi-7772022b2/)
+- 🐙 **GitHub:** [@cyberpman](https://github.com/cyberpman)
+
+---
+
+*"Security is not a product, but a continuous process of learning, investigating, and improving."*
