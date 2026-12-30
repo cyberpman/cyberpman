@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="cyberpman-github-banner-under-1mb.jpg" width="100%" alt="CyberPMan | Ayomiposi Okimi - Cybersecurity Analyst | SOC Operations | Threat Intelligence | Ethical Hacking">
+</p>
 # 👋 Hi, I'm Ayomiposi Okimi
 
 ### Aspiring SOC Analyst | Threat Detection | Incident Response
